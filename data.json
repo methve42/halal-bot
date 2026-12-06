@@ -84,8 +84,8 @@
     "name": "ServiceNow, Inc.",
     "sector": "Technology",
     "price": 77.99,
-    "target": 142.42,
-    "growth": 82.6,
+    "target": 141.61,
+    "growth": 81.6,
     "debt_ratio": 9.6,
     "currency": "\u20ac"
   },
@@ -194,8 +194,8 @@
     "name": "MongoDB, Inc.",
     "sector": "Technology",
     "price": 240.17,
-    "target": 385.86,
-    "growth": 60.7,
+    "target": 384.57,
+    "growth": 60.1,
     "debt_ratio": 0.2,
     "currency": "\u20ac"
   },
