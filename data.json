@@ -34,8 +34,8 @@
     "name": "Recursion Pharmaceuticals, Inc.",
     "sector": "Healthcare",
     "price": 2.59,
-    "target": 6.3,
-    "growth": 143.7,
+    "target": 6.44,
+    "growth": 149.1,
     "debt_ratio": 4.3,
     "currency": "\u20ac"
   },
@@ -104,8 +104,8 @@
     "name": "NVIDIA Corporation",
     "sector": "Technology",
     "price": 118.18,
-    "target": 215.55,
-    "growth": 82.4,
+    "target": 216.07,
+    "growth": 82.8,
     "debt_ratio": 1.3,
     "currency": "\u20ac"
   },
